@@ -1,0 +1,15 @@
+* {
+  margin: 0;
+  padding: 0;
+}
+body {
+  height: 100vh;
+  overflow: hidden;
+}
+.box {
+  position: relative;
+  height: 30px;
+  width: 30px;
+  background: #000;
+  border-radius: 50%;
+}
